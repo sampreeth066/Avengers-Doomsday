@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Avengers Doomsday</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Stencil:opsz,wght@10..72,500;10..72,800;10..72,900&family=Grenze+Gotisch:wght@500;800&family=Saira+Condensed:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="sky" aria-hidden="true"></canvas>
+
+  <header class="topbar">
+    <div class="brand"><small>Avengers</small> Doomsday</div>
+    <div class="status">
+      <span id="roomTag" hidden></span>
+      <span id="phaseTag"></span>
+      <button id="exitBtn" class="mini" type="button" hidden>Exit room</button>
+    </div>
+  </header>
+
+  <div class="layout solo" id="layout">
+    <main id="stage" aria-live="polite"></main>
+    <aside id="side" hidden>
+      <h2>War table</h2>
+      <div id="players"></div>
+      <h2>Dispatches</h2>
+      <ol id="log"></ol>
+    </aside>
+  </div>
+
+  <dialog id="exitDialog">
+    <form method="dialog" class="panel">
+      <h2>Leave this room?</h2>
+      <p>You can come back with the same code and name. You'll join again from the next turn.</p>
+      <div class="row"><button class="btn ghost" value="stay">Stay</button><button class="btn" value="leave">Leave room</button></div>
+    </form>
+  </dialog>
+  <div id="toast" role="status"></div>
+  <div id="shutter" aria-hidden="true"><div></div><div></div><b></b></div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
