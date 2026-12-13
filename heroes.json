@@ -1,0 +1,262 @@
+[
+ {
+  "id": "doctor-doom",
+  "name": "Doctor Doom",
+  "base": 16,
+  "atk": 95,
+  "def": 85,
+  "hp": 100,
+  "line": "Monarch of Latveria",
+  "img": null
+ },
+ {
+  "id": "thor",
+  "name": "Thor",
+  "base": 15,
+  "atk": 90,
+  "def": 70,
+  "hp": 100,
+  "line": "God of Thunder",
+  "img": null
+ },
+ {
+  "id": "scarlet-witch",
+  "name": "Scarlet Witch",
+  "base": 14,
+  "atk": 95,
+  "def": 45,
+  "hp": 100,
+  "line": "Chaos magic",
+  "img": null
+ },
+ {
+  "id": "hulk",
+  "name": "Hulk",
+  "base": 14,
+  "atk": 85,
+  "def": 80,
+  "hp": 100,
+  "line": "Strongest there is",
+  "img": null
+ },
+ {
+  "id": "captain-marvel",
+  "name": "Captain Marvel",
+  "base": 13,
+  "atk": 80,
+  "def": 75,
+  "hp": 100,
+  "line": "Binary powered",
+  "img": null
+ },
+ {
+  "id": "doctor-strange",
+  "name": "Doctor Strange",
+  "base": 13,
+  "atk": 75,
+  "def": 80,
+  "hp": 100,
+  "line": "Sorcerer Supreme",
+  "img": null
+ },
+ {
+  "id": "iron-man",
+  "name": "Iron Man",
+  "base": 13,
+  "atk": 80,
+  "def": 65,
+  "hp": 100,
+  "line": "Armoured Avenger",
+  "img": null
+ },
+ {
+  "id": "magneto",
+  "name": "Magneto",
+  "base": 12,
+  "atk": 85,
+  "def": 65,
+  "hp": 100,
+  "line": "Master of magnetism",
+  "img": null
+ },
+ {
+  "id": "captain-america",
+  "name": "Captain America",
+  "base": 11,
+  "atk": 65,
+  "def": 85,
+  "hp": 100,
+  "line": "The shield",
+  "img": null
+ },
+ {
+  "id": "black-panther",
+  "name": "Black Panther",
+  "base": 11,
+  "atk": 70,
+  "def": 70,
+  "hp": 100,
+  "line": "King of Wakanda",
+  "img": null
+ },
+ {
+  "id": "deadpool",
+  "name": "Deadpool",
+  "base": 10,
+  "atk": 85,
+  "def": 60,
+  "hp": 100,
+  "line": "Merc with a mouth",
+  "img": null
+ },
+ {
+  "id": "wolverine",
+  "name": "Wolverine",
+  "base": 11,
+  "atk": 80,
+  "def": 55,
+  "hp": 100,
+  "line": "Adamantium claws",
+  "img": null
+ },
+ {
+  "id": "spider-man",
+  "name": "Spider-Man",
+  "base": 10,
+  "atk": 70,
+  "def": 60,
+  "hp": 100,
+  "line": "Friendly neighbour",
+  "img": null
+ },
+ {
+  "id": "loki",
+  "name": "Loki",
+  "base": 9,
+  "atk": 65,
+  "def": 60,
+  "hp": 100,
+  "line": "God of Mischief",
+  "img": null
+ },
+ {
+  "id": "thing",
+  "name": "Thing",
+  "base": 9,
+  "atk": 60,
+  "def": 90,
+  "hp": 100,
+  "line": "Clobbering time",
+  "img": null
+ },
+ {
+  "id": "namor",
+  "name": "Namor",
+  "base": 9,
+  "atk": 75,
+  "def": 60,
+  "hp": 100,
+  "line": "King of Talokan",
+  "img": null
+ },
+ {
+  "id": "gambit",
+  "name": "Gambit",
+  "base": 8,
+  "atk": 70,
+  "def": 45,
+  "hp": 100,
+  "line": "Charged cards",
+  "img": null
+ },
+ {
+  "id": "shang-chi",
+  "name": "Shang-Chi",
+  "base": 8,
+  "atk": 65,
+  "def": 65,
+  "hp": 100,
+  "line": "Master of kung fu",
+  "img": null
+ },
+ {
+  "id": "winter-soldier",
+  "name": "Winter Soldier",
+  "base": 7,
+  "atk": 60,
+  "def": 55,
+  "hp": 100,
+  "line": "Metal arm",
+  "img": null
+ },
+ {
+  "id": "shuri",
+  "name": "Shuri",
+  "base": 7,
+  "atk": 55,
+  "def": 45,
+  "hp": 100,
+  "line": "Wakandan genius",
+  "img": null
+ },
+ {
+  "id": "yelena-belova",
+  "name": "Yelena Belova",
+  "base": 6,
+  "atk": 55,
+  "def": 50,
+  "hp": 100,
+  "line": "Black Widow",
+  "img": null
+ },
+ {
+  "id": "ant-man",
+  "name": "Ant-Man",
+  "base": 6,
+  "atk": 45,
+  "def": 55,
+  "hp": 100,
+  "line": "Size shifter",
+  "img": null
+ },
+ {
+  "id": "falcon",
+  "name": "Falcon",
+  "base": 6,
+  "atk": 50,
+  "def": 60,
+  "hp": 100,
+  "line": "Takes wing",
+  "img": null
+ },
+ {
+  "id": "invisible-woman",
+  "name": "Invisible Woman",
+  "base": 8,
+  "atk": 45,
+  "def": 95,
+  "hp": 100,
+  "line": "Force fields",
+  "img": null
+ },
+ {
+  "id": "mister-fantastic",
+  "name": "Mister Fantastic",
+  "base": 7,
+  "atk": 50,
+  "def": 75,
+  "hp": 100,
+  "line": "Stretched thin",
+  "img": null
+ },
+ {
+  "id": "cyclops",
+  "name": "Cyclops",
+  "base": 8,
+  "atk": 75,
+  "def": 45,
+  "hp": 100,
+  "line": "Optic blast",
+  "img": null
+ }
+]
